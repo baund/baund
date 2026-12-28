@@ -1,11 +1,21 @@
 # Hi, I'm Gin
 
-I work on websites for [AM Zeal Media](https://amzealmedia.com), mostly with [Astro](https://astro.build) and Tailwind CSS.
+I work in marketing and digital marketing at [AM Zeal Media](https://amzealmedia.com), a studio in Dhaka for small and growing businesses.
 
-## Projects
+## What I work on
 
-**[launch-check](https://github.com/baund/launch-check)** finds leftover template text, broken links and missing basics in a website before it goes live. I made it for sites that start from a template, where it is easy to miss a stray "Lorem ipsum".
+- **Marketing direction:** who to reach, which channels come first, and a written plan
+- **Social media and content:** planning, graphics and copy
+- **Search and paid advertising:** campaign planning, setup and reporting
 
-## Learning
+The approach is simple: plan first, then make the posts and ads that follow.
 
-JavaScript, testing, and contributing to the open source tools I use.
+## On GitHub
+
+I use this space for small tools that help with marketing work.
+
+**[launch-check](https://github.com/baund/launch-check)** checks a website before you send people to it. It finds broken links, leftover template text and missing search descriptions, so a campaign doesn't lead to a page with mistakes.
+
+## Say hello
+
+You can reach the studio at [amzealmedia.com/contact](https://amzealmedia.com/contact).
