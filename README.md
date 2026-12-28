@@ -12,11 +12,13 @@ The approach is simple: plan first, then make the posts and ads that follow.
 
 ## On GitHub
 
-I use this space for small tools that help with marketing work.
+I use this space for small, free tools that help with marketing work. The first four run in your browser and keep what you enter on your own computer.
 
-**[Campaign Links](https://baund.github.io/campaign-links/)** makes tagged links for a whole campaign at once, so Google Analytics can show which post, ad or message brought people in. It runs in the browser ([source](https://github.com/baund/campaign-links)).
-
-**[launch-check](https://github.com/baund/launch-check)** checks a website before you send people to it. It finds broken links, leftover template text and missing search descriptions, so a campaign doesn't lead to a page with mistakes.
+- **[Campaign Links](https://baund.github.io/campaign-links/)** makes tagged links for a whole campaign at once, so Google Analytics can show which post, ad or message brought people in.
+- **[Ad Report](https://baund.github.io/ad-report/)** turns a Facebook or Google Ads export into a report a client can read.
+- **[Ad Test](https://baund.github.io/ad-test/)** tells you whether one ad really beat another or whether it could just be luck.
+- **[Content Calendar](https://baund.github.io/content-calendar/)** plans a month of posts and exports them to a spreadsheet or calendar app.
+- **[launch-check](https://github.com/baund/launch-check)** checks a website for broken links and leftover template text before a campaign sends people to it.
 
 ## Say hello
 
