@@ -14,6 +14,8 @@ The approach is simple: plan first, then make the posts and ads that follow.
 
 I use this space for small tools that help with marketing work.
 
+**[Campaign Links](https://baund.github.io/campaign-links/)** makes tagged links for a whole campaign at once, so Google Analytics can show which post, ad or message brought people in. It runs in the browser ([source](https://github.com/baund/campaign-links)).
+
 **[launch-check](https://github.com/baund/launch-check)** checks a website before you send people to it. It finds broken links, leftover template text and missing search descriptions, so a campaign doesn't lead to a page with mistakes.
 
 ## Say hello
